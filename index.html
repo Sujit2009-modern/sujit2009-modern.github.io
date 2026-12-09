@@ -74,6 +74,7 @@ href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
 
 </section>
 
+
 <section class="welcome-dashboard">
 
     <p class="welcome-label">PERSONAL PORTFOLIO</p>
@@ -82,10 +83,20 @@ href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
 
     <h3 id="timeGreeting">Hello, visitor!</h3>
 
+    <button id="welcomeButton">Click Me</button>
+
+    <p class="click-counter">
+        Button clicks: <span id="clickCount">0</span>
+    </p>
+
     <div class="visitor-controls">
-        <input type="text" id="visitorName"
-               placeholder="Enter your name">
-        <button id="nameButton">Submit Name</button>
+        <input
+            type="text"
+            id="visitorName"
+            placeholder="Enter your name"
+        >
+
+        <button id="nameButton" disabled>Submit Name</button>
         <button id="clearButton">Clear</button>
     </div>
 
@@ -94,6 +105,7 @@ href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
     <div class="dashboard-divider"></div>
 
     <div class="dashboard-info">
+
         <div>
             <span class="info-label">CURRENT TIME</span>
             <p id="digitalClock">Loading...</p>
@@ -103,11 +115,12 @@ href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
             <span class="info-label">TODAY'S DATE</span>
             <p id="currentDate">Loading...</p>
         </div>
+
     </div>
 
     <button id="themeButton">Switch to Light Mode</button>
 
-</section>    
+</section>
     <!-- About Me Section -->
     <section class="card" id="about">
 
@@ -214,10 +227,6 @@ Beyond academics, I am interested in research, education, and social initiatives
     </ul>
 </div>
 </section>
-
-<section class="card" id="certificates">
-    <h2>Certificates & Courses</h2>
-
 
 <section class="card" id="certificates">
 
