@@ -1769,3 +1769,12 @@ body.light-mode .cyber-footer {
         font-size: 14px;
     }
 }
+
+/* Blue colour for bold project labels */
+
+#projects .project-card strong,
+#projects .project-card b {
+    color: #60A5FA !important;
+    font-weight: 700;
+}
+
