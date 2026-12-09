@@ -1521,3 +1521,156 @@ body.light-mode .skill-category,
 body.light-mode .project-card {
     transition: all 0.3s ease;
 }
+
+
+/* =====================================
+   CYBERSENTINEL PROJECT DESIGN
+===================================== */
+
+.cybersentinel-card {
+    position: relative;
+    overflow: hidden;
+    border: 1px solid #3B82F6;
+    background: linear-gradient(
+        145deg,
+        #111C32,
+        #172744
+    );
+}
+
+.cyber-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.cyber-label {
+    color: #A78BFA;
+    font-size: 11px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.cyber-header h3 {
+    font-size: 27px;
+    margin-top: 8px;
+}
+
+.cyber-subtitle {
+    color: #93C5FD;
+    font-size: 14px;
+}
+
+.cybersentinel-card h4 {
+    color: #60A5FA;
+    margin-top: 25px;
+    margin-bottom: 12px;
+}
+
+.cyber-modules {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+}
+
+.cyber-modules div {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    padding: 15px;
+    background: rgba(59, 130, 246, 0.10);
+    border: 1px solid #334D78;
+    border-radius: 10px;
+}
+
+.cyber-modules strong {
+    color: #93C5FD;
+    font-size: 14px;
+}
+
+.cyber-modules span {
+    color: #CBD5E1;
+    font-size: 12px;
+}
+
+.cyber-tech {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 9px;
+    margin-top: 15px;
+}
+
+.cyber-tech span {
+    padding: 7px 12px;
+    border-radius: 7px;
+    background: rgba(139, 92, 246, 0.15);
+    border: 1px solid #51417C;
+    color: #C4B5FD;
+    font-size: 12px;
+}
+
+.cyber-footer {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 25px;
+    padding-top: 15px;
+    border-top: 1px solid #334155;
+    color: #94A3B8;
+    font-size: 12px;
+}
+
+/* LIGHT MODE */
+
+body.light-mode .cybersentinel-card {
+    background: linear-gradient(
+        145deg,
+        #FFFFFF,
+        #EFF6FF
+    );
+    border-color: #93C5FD;
+}
+
+body.light-mode .cyber-modules div {
+    background: #EFF6FF;
+    border-color: #BFDBFE;
+}
+
+body.light-mode .cyber-modules strong {
+    color: #1D4ED8;
+}
+
+body.light-mode .cyber-modules span {
+    color: #475569;
+}
+
+body.light-mode .cyber-tech span {
+    background: #EDE9FE;
+    color: #5B21B6;
+    border-color: #DDD6FE;
+}
+
+body.light-mode .cyber-footer {
+    color: #64748B;
+}
+
+/* MOBILE RESPONSIVENESS */
+
+@media (max-width: 600px) {
+
+    .cyber-header {
+        flex-direction: column;
+    }
+
+    .cyber-modules {
+        grid-template-columns: 1fr;
+    }
+
+    .cyber-footer {
+        flex-direction: column;
+    }
+}
+
