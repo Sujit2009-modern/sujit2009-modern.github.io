@@ -74,26 +74,40 @@ href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
 
 </section>
 
-<div class="welcome-section">
-    <p id="welcomeMessage">Welcome to my portfolio!</p>
-    <p id="timeGreeting">Hello, visitor!</p>
+<section class="welcome-dashboard">
+
+    <p class="welcome-label">PERSONAL PORTFOLIO</p>
+
+    <h2 id="welcomeMessage">Welcome to my portfolio!</h2>
+
+    <h3 id="timeGreeting">Hello, visitor!</h3>
+
+    <div class="visitor-controls">
+        <input type="text" id="visitorName"
+               placeholder="Enter your name">
+        <button id="nameButton">Submit Name</button>
+        <button id="clearButton">Clear</button>
+    </div>
+
+    <p id="personalGreeting"></p>
+
+    <div class="dashboard-divider"></div>
+
+    <div class="dashboard-info">
+        <div>
+            <span class="info-label">CURRENT TIME</span>
+            <p id="digitalClock">Loading...</p>
+        </div>
+
+        <div>
+            <span class="info-label">TODAY'S DATE</span>
+            <p id="currentDate">Loading...</p>
+        </div>
+    </div>
+
     <button id="themeButton">Switch to Light Mode</button>
-    <input
-    type="text"
-    id="visitorName"
-    placeholder="Enter your name"
->
 
-<button id="nameButton">Submit Name</button>
-<button id="clearButton">Clear</button>
-
-<p id="personalGreeting"></p>
-</div>
-
-<p>Current Time: <span id="digitalClock">Loading...</span></p>
-<p>Today's Date: <span id="currentDate">Loading...</span></p>
-
-    
+</section>    
     <!-- About Me Section -->
     <section class="card" id="about">
 
