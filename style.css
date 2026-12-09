@@ -1674,3 +1674,98 @@ body.light-mode .cyber-footer {
     }
 }
 
+/* PERSONAL PORTFOLIO PROJECT CARD */
+
+.project-card:not(.cybersentinel-card) {
+    position: relative;
+    overflow: hidden;
+    background: linear-gradient(
+        135deg,
+        #111C32,
+        #172B4D
+    );
+    border: 1px solid #315B9E;
+    border-radius: 16px;
+    padding: 28px;
+    margin: 22px auto;
+    max-width: 900px;
+
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.2);
+
+    transition: transform 0.3s ease,
+                box-shadow 0.3s ease,
+                border-color 0.3s ease;
+}
+
+/* Hover Effect */
+
+.project-card:not(.cybersentinel-card):hover {
+    transform: translateY(-6px);
+    border-color: #60A5FA;
+    box-shadow: 0 12px 30px rgba(37, 99, 235, 0.2);
+}
+
+/* Project Title */
+
+.project-card:not(.cybersentinel-card) h3 {
+    color: #60A5FA;
+    font-size: 23px;
+    margin-bottom: 18px;
+}
+
+/* Project Description */
+
+.project-card:not(.cybersentinel-card) p {
+    color: #DBEAFE;
+    font-size: 15px;
+    line-height: 1.8;
+    margin-bottom: 14px;
+}
+
+/* Project Features */
+
+.project-card:not(.cybersentinel-card) ul {
+    padding-left: 25px;
+    margin: 12px 0 20px;
+}
+
+.project-card:not(.cybersentinel-card) li {
+    color: #D1DDF0;
+    line-height: 1.9;
+    margin-bottom: 6px;
+}
+
+/* Status */
+
+.project-card:not(.cybersentinel-card) .achievement-status {
+    display: inline-block;
+    margin-top: 12px;
+    padding: 8px 15px;
+
+    background: rgba(37, 99, 235, 0.15);
+    color: #93C5FD;
+
+    border: 1px solid #315B9E;
+    border-radius: 20px;
+
+    font-size: 13px;
+    font-weight: 600;
+}
+
+/* Mobile Responsive */
+
+@media (max-width: 768px) {
+    .project-card:not(.cybersentinel-card) {
+        padding: 20px;
+        margin: 16px auto;
+    }
+
+    .project-card:not(.cybersentinel-card) h3 {
+        font-size: 19px;
+    }
+
+    .project-card:not(.cybersentinel-card) p,
+    .project-card:not(.cybersentinel-card) li {
+        font-size: 14px;
+    }
+}
