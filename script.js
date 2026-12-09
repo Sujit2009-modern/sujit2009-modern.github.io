@@ -97,22 +97,31 @@ themeButton.addEventListener("click", function() {
     }
 });
 
-const digitalClock = document.getElementById("digitalClock");
+// DIGITAL CLOCK AND DATE
+
 function updateClock() {
     const now = new Date();
 
-    const currentTime = now.toLocaleTimeString();
-    digitalClock.textContent = currentTime;
+    const digitalClock =
+        document.getElementById("digitalClock");
 
-    const dateOptions = {
-    weekday: "long",
-    year: "numeric",
-    month: "long",
-    day: "numeric"
-};
+    const currentDate =
+        document.getElementById("currentDate");
 
-document.getElementById("currentDate").textContent =
-    now.toLocaleDateString("en-IN", dateOptions);
+    if (digitalClock) {
+        digitalClock.textContent =
+            now.toLocaleTimeString("en-IN");
+    }
+
+    if (currentDate) {
+        currentDate.textContent =
+            now.toLocaleDateString("en-IN", {
+                weekday: "long",
+                day: "numeric",
+                month: "long",
+                year: "numeric"
+            });
+    }
 }
 
 updateClock();
